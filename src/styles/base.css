@@ -763,6 +763,20 @@ html { scroll-padding-top: 90px; }
 @media (max-width: 620px) {
   .pk-prose figure.pk-fig.alignright, .pk-prose figure.pk-fig.alignleft { float: none; width: 100%; margin: 1.8em 0; }
 }
+/* A product card in a post: <div class="pk-buy"> holds a picture, a few facts and one button.
+   It uses the theme's own tokens, so it follows light and dark, and stacks on a phone. */
+.pk-buy { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 26px; align-items: center; margin: 1.8em 0 1.1em; padding: 22px; border: 2px solid var(--line); border-radius: 22px; background: var(--surface); box-shadow: var(--pop); }
+.pk-prose a.pk-buy-img { display: block; padding: 0; background: none; }
+.pk-prose .pk-buy img { width: 100%; border-radius: 14px; box-shadow: none; }
+.pk-buy-body > * + * { margin-top: 0.75em; }
+.pk-buy-kicker { font: 600 0.7rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-2); }
+.pk-buy-name { font: 800 1.35rem/1.2 var(--display); font-stretch: 108%; letter-spacing: -0.02em; }
+.pk-buy-desc { font-size: 0.97rem; line-height: 1.6; }
+.pk-prose ul.pk-buy-specs { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.pk-prose ul.pk-buy-specs li { margin: 0; }
+.pk-prose a.pk-buy-btn { margin-top: 1.1em; padding: 13px 22px; background: var(--amber); color: var(--on-amber); font-weight: 800; }
+.pk-buy-note, .pk-buy-disclosure { font-size: 0.85rem; line-height: 1.5; color: var(--fg-2); }
+@media (max-width: 620px) { .pk-buy { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 16px; } }
 .pk-prose img { width: auto; max-width: 100%; height: auto; }
 .pk-prose img[width="1"], .pk-prose img[height="1"] { display: none; }
 .pk-prose iframe { max-width: 100%; border: 2px solid var(--line); border-radius: 18px; }
