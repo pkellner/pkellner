@@ -751,6 +751,18 @@ html { scroll-padding-top: 90px; }
 .pk-prose .alignleft { float: left; margin: 0.4em 1.4em 1em 0; }
 .pk-prose .alignright { float: right; margin: 0.4em 0 1em 1.4em; }
 .pk-prose .aligncenter { margin-inline: auto; }
+/* A picture in the margin: <figure class="pk-fig alignright"> (or alignleft) with an optional
+   <figcaption>. Text wraps beside it; on a phone it takes the full width. */
+.pk-prose figure.pk-fig { margin: 1.8em 0; }
+.pk-prose figure.pk-fig img { width: 100%; }
+.pk-prose figure.pk-fig figcaption { margin-top: 0.8em; font-size: 0.85rem; line-height: 1.45; color: var(--fg-2); }
+.pk-prose figure.pk-fig.alignright, .pk-prose figure.pk-fig.alignleft { width: min(46%, 360px); }
+.pk-prose figure.pk-fig.alignright { margin: 1.5em 6px 1.2em 1.9em; }
+.pk-prose figure.pk-fig.alignleft { margin: 1.5em 1.9em 1.2em 0; }
+.pk-prose:has(figure.pk-fig) :is(h2, hr) { clear: both; }
+@media (max-width: 620px) {
+  .pk-prose figure.pk-fig.alignright, .pk-prose figure.pk-fig.alignleft { float: none; width: 100%; margin: 1.8em 0; }
+}
 .pk-prose img { width: auto; max-width: 100%; height: auto; }
 .pk-prose img[width="1"], .pk-prose img[height="1"] { display: none; }
 .pk-prose iframe { max-width: 100%; border: 2px solid var(--line); border-radius: 18px; }
