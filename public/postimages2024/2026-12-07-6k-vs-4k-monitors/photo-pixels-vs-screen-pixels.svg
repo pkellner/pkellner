@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700" role="img" aria-labelledby="pt pd" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="pt">Photo pixels against screen pixels at 100 percent zoom</title>
+  <desc id="pd">On the 6K monitor each photo pixel lands on exactly one screen pixel. On the 4K monitor at the same setting each screen pixel covers about two and a half photo pixels, so they are blended.</desc>
+  <defs>
+    <!-- a 6 x 6 patch of photo pixels -->
+    <g id="photo">
+      <rect x="0" y="0" width="40" height="40" fill="#f4d35e"/><rect x="40" y="0" width="40" height="40" fill="#f0b849"/><rect x="80" y="0" width="40" height="40" fill="#ee964b"/><rect x="120" y="0" width="40" height="40" fill="#f95738"/><rect x="160" y="0" width="40" height="40" fill="#d7263d"/><rect x="200" y="0" width="40" height="40" fill="#9b1d47"/>
+      <rect x="0" y="40" width="40" height="40" fill="#f0b849"/><rect x="40" y="40" width="40" height="40" fill="#ee964b"/><rect x="80" y="40" width="40" height="40" fill="#f95738"/><rect x="120" y="40" width="40" height="40" fill="#d7263d"/><rect x="160" y="40" width="40" height="40" fill="#9b1d47"/><rect x="200" y="40" width="40" height="40" fill="#5f1a57"/>
+      <rect x="0" y="80" width="40" height="40" fill="#ee964b"/><rect x="40" y="80" width="40" height="40" fill="#f95738"/><rect x="80" y="80" width="40" height="40" fill="#d7263d"/><rect x="120" y="80" width="40" height="40" fill="#9b1d47"/><rect x="160" y="80" width="40" height="40" fill="#5f1a57"/><rect x="200" y="80" width="40" height="40" fill="#2f2a7a"/>
+      <rect x="0" y="120" width="40" height="40" fill="#f95738"/><rect x="40" y="120" width="40" height="40" fill="#d7263d"/><rect x="80" y="120" width="40" height="40" fill="#9b1d47"/><rect x="120" y="120" width="40" height="40" fill="#5f1a57"/><rect x="160" y="120" width="40" height="40" fill="#2f2a7a"/><rect x="200" y="120" width="40" height="40" fill="#1b4fb0"/>
+      <rect x="0" y="160" width="40" height="40" fill="#d7263d"/><rect x="40" y="160" width="40" height="40" fill="#9b1d47"/><rect x="80" y="160" width="40" height="40" fill="#5f1a57"/><rect x="120" y="160" width="40" height="40" fill="#2f2a7a"/><rect x="160" y="160" width="40" height="40" fill="#1b4fb0"/><rect x="200" y="160" width="40" height="40" fill="#1f86d6"/>
+      <rect x="0" y="200" width="40" height="40" fill="#9b1d47"/><rect x="40" y="200" width="40" height="40" fill="#5f1a57"/><rect x="80" y="200" width="40" height="40" fill="#2f2a7a"/><rect x="120" y="200" width="40" height="40" fill="#1b4fb0"/><rect x="160" y="200" width="40" height="40" fill="#1f86d6"/><rect x="200" y="200" width="40" height="40" fill="#35c4e8"/>
+    </g>
+    <clipPath id="patch"><rect x="0" y="0" width="240" height="240" rx="6"/></clipPath>
+  </defs>
+  <rect width="600" height="700" rx="22" fill="#0d111b"/>
+  <text x="300" y="46" fill="#eef1f8" font-size="25" font-weight="700" text-anchor="middle">Photoshop at 100%</text>
+  <text x="300" y="74" fill="#a4acc3" font-size="18" text-anchor="middle">colored squares = photo pixels · white lines = screen pixels</text>
+
+  <!-- 6K -->
+  <g transform="translate(40,104)">
+    <g clip-path="url(#patch)"><use href="#photo"/>
+      <g stroke="#ffffff" stroke-width="2.5" opacity="0.95">
+        <path d="M40 0V240M80 0V240M120 0V240M160 0V240M200 0V240M0 40H240M0 80H240M0 120H240M0 160H240M0 200H240"/>
+      </g>
+    </g>
+    <rect x="0" y="0" width="240" height="240" rx="6" fill="none" stroke="#6fdc4b" stroke-width="4"/>
+    <rect x="270" y="0" width="62" height="30" rx="15" fill="#6fdc4b"/>
+    <text x="301" y="21" fill="#0d111b" font-size="17" font-weight="800" text-anchor="middle">6K</text>
+    <text x="270" y="68" fill="#eef1f8" font-size="23" font-weight="700">1 photo pixel</text>
+    <text x="270" y="96" fill="#eef1f8" font-size="23" font-weight="700">= 1 screen pixel</text>
+    <text x="270" y="134" fill="#c3c9da" font-size="18.5">Every line falls on</text>
+    <text x="270" y="156" fill="#c3c9da" font-size="18.5">an edge. What you see</text>
+    <text x="270" y="178" fill="#c3c9da" font-size="18.5">is the file, untouched.</text>
+  </g>
+
+  <!-- 4K: each screen pixel spans 6016/3840 = 1.567 photo pixels -->
+  <g transform="translate(40,392)">
+    <g clip-path="url(#patch)"><use href="#photo"/>
+      <g stroke="#ffffff" stroke-width="2.5" opacity="0.95">
+        <path d="M62.7 0V240M125.3 0V240M188 0V240M0 62.7H240M0 125.3H240M0 188H240"/>
+      </g>
+    </g>
+    <rect x="0" y="0" width="240" height="240" rx="6" fill="none" stroke="#eba50c" stroke-width="4"/>
+    <rect x="270" y="0" width="62" height="30" rx="15" fill="#eba50c"/>
+    <text x="301" y="21" fill="#0d111b" font-size="17" font-weight="800" text-anchor="middle">4K</text>
+    <text x="270" y="68" fill="#eef1f8" font-size="23" font-weight="700">2.5 photo pixels</text>
+    <text x="270" y="96" fill="#eef1f8" font-size="23" font-weight="700">per screen pixel</text>
+    <text x="270" y="134" fill="#c3c9da" font-size="18.5">The lines cut through</text>
+    <text x="270" y="156" fill="#c3c9da" font-size="18.5">the squares, so each</text>
+    <text x="270" y="178" fill="#c3c9da" font-size="18.5">screen pixel shows a blend.</text>
+  </g>
+  <text x="300" y="672" fill="#a4acc3" font-size="17" text-anchor="middle">Both displays set to “looks like 3008 × 1692”</text>
+</svg>

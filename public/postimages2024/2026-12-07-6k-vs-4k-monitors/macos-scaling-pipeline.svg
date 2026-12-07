@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How macOS draws a "looks like 3008 x 1692" desktop on a 6K and a 4K monitor</title>
+  <desc id="d">Both monitors get the same 3008 by 1692 point desktop, drawn at 2x as a 6016 by 3384 pixel image. The 6K panel shows that image pixel for pixel. The 4K panel receives it shrunk to 3840 by 2160, 64 percent of the size, so every edge is resampled.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a4acc3"/></marker>
+  </defs>
+  <rect width="1200" height="640" rx="22" fill="#0d111b"/>
+  <text x="600" y="52" fill="#eef1f8" font-size="28" font-weight="700" text-anchor="middle">One setting, two very different trips to the glass</text>
+
+  <!-- column headings -->
+  <g fill="#a4acc3" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">
+    <text x="190" y="96">1 · WHAT YOU CHOOSE</text>
+    <text x="600" y="96">2 · WHAT macOS DRAWS</text>
+    <text x="1010" y="96">3 · WHAT THE PANEL SHOWS</text>
+  </g>
+
+  <!-- 6K row -->
+  <g>
+    <rect x="40" y="118" width="300" height="200" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+    <text x="190" y="170" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">Looks like</text>
+    <text x="190" y="212" fill="#eef1f8" font-size="34" font-weight="800" text-anchor="middle">3008 × 1692</text>
+    <text x="190" y="250" fill="#a4acc3" font-size="17" text-anchor="middle">points: the size of everything</text>
+    <text x="190" y="276" fill="#a4acc3" font-size="17" text-anchor="middle">you see and click</text>
+
+    <line x1="350" y1="218" x2="436" y2="218" stroke="#a4acc3" stroke-width="3" marker-end="url(#ah)"/>
+    <text x="393" y="204" fill="#a4acc3" font-size="16" font-weight="700" text-anchor="middle">× 2</text>
+
+    <rect x="450" y="118" width="300" height="200" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+    <text x="600" y="170" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">Rendered image</text>
+    <text x="600" y="212" fill="#eef1f8" font-size="34" font-weight="800" text-anchor="middle">6016 × 3384</text>
+    <text x="600" y="250" fill="#a4acc3" font-size="17" text-anchor="middle">20.4 megapixels, every frame</text>
+    <text x="600" y="276" fill="#a4acc3" font-size="17" text-anchor="middle">1 point = 2 × 2 pixels</text>
+
+    <line x1="760" y1="218" x2="846" y2="218" stroke="#6fdc4b" stroke-width="3" marker-end="url(#ah)"/>
+    <text x="803" y="204" fill="#6fdc4b" font-size="16" font-weight="700" text-anchor="middle">1 : 1</text>
+
+    <rect x="860" y="118" width="300" height="200" rx="16" fill="#12240f" stroke="#6fdc4b" stroke-width="3"/>
+    <rect x="880" y="104" width="64" height="30" rx="15" fill="#6fdc4b"/>
+    <text x="912" y="125" fill="#0d111b" font-size="17" font-weight="800" text-anchor="middle">6K</text>
+    <text x="1010" y="170" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">ASUS PA32QCV panel</text>
+    <text x="1010" y="212" fill="#6fdc4b" font-size="34" font-weight="800" text-anchor="middle">6016 × 3384</text>
+    <text x="1010" y="250" fill="#eef1f8" font-size="17" text-anchor="middle">every rendered pixel lands</text>
+    <text x="1010" y="276" fill="#eef1f8" font-size="17" text-anchor="middle">on its own real pixel</text>
+  </g>
+
+  <!-- 4K row -->
+  <g>
+    <rect x="40" y="368" width="300" height="200" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+    <text x="190" y="420" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">Looks like</text>
+    <text x="190" y="462" fill="#eef1f8" font-size="34" font-weight="800" text-anchor="middle">3008 × 1692</text>
+    <text x="190" y="500" fill="#a4acc3" font-size="17" text-anchor="middle">the same setting,</text>
+    <text x="190" y="526" fill="#a4acc3" font-size="17" text-anchor="middle">the same size on screen</text>
+
+    <line x1="350" y1="468" x2="436" y2="468" stroke="#a4acc3" stroke-width="3" marker-end="url(#ah)"/>
+    <text x="393" y="454" fill="#a4acc3" font-size="16" font-weight="700" text-anchor="middle">× 2</text>
+
+    <rect x="450" y="368" width="300" height="200" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+    <text x="600" y="420" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">Rendered image</text>
+    <text x="600" y="462" fill="#eef1f8" font-size="34" font-weight="800" text-anchor="middle">6016 × 3384</text>
+    <text x="600" y="500" fill="#a4acc3" font-size="17" text-anchor="middle">the same 20.4 megapixels:</text>
+    <text x="600" y="526" fill="#a4acc3" font-size="17" text-anchor="middle">the Mac does the 6K work anyway</text>
+
+    <line x1="760" y1="468" x2="846" y2="468" stroke="#eba50c" stroke-width="3" marker-end="url(#ah)"/>
+    <text x="803" y="454" fill="#eba50c" font-size="16" font-weight="700" text-anchor="middle">× 0.64</text>
+
+    <rect x="860" y="368" width="300" height="200" rx="16" fill="#2a2008" stroke="#eba50c" stroke-width="3"/>
+    <rect x="880" y="354" width="64" height="30" rx="15" fill="#eba50c"/>
+    <text x="912" y="375" fill="#0d111b" font-size="17" font-weight="800" text-anchor="middle">4K</text>
+    <text x="1010" y="420" fill="#eef1f8" font-size="19" font-weight="600" text-anchor="middle">Dell U3219Q panel</text>
+    <text x="1010" y="462" fill="#eba50c" font-size="34" font-weight="800" text-anchor="middle">3840 × 2160</text>
+    <text x="1010" y="500" fill="#eef1f8" font-size="17" text-anchor="middle">shrunk to fit: 1 point = 1.28 pixels,</text>
+    <text x="1010" y="526" fill="#eef1f8" font-size="17" text-anchor="middle">so every edge is blended</text>
+  </g>
+
+  <text x="600" y="612" fill="#a4acc3" font-size="17" text-anchor="middle">Same desktop, same text size, same work for the GPU. Only one of them shows you all of it.</text>
+</svg>
