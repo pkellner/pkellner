@@ -214,6 +214,30 @@ The 3px row in the eye chart is the demonstration, not the point. The point is t
 
 The Dells are still good monitors, especially for a machine that is not a Mac.
 
+## Where to Buy
+
+This is the monitor in the photos, and the only 6K monitor I can recommend from my own desk. Its price moves around a lot, so I have not quoted one. The button shows today's.
+
+<div class="pk-buy">
+  <a class="pk-buy-img" href="https://link.amazon/B0dFwWbOU" target="_blank" rel="sponsored noopener noreferrer">
+    <img src="/postimages2024/2026-12-07-6k-vs-4k-monitors/asus-proart-pa32qcv-on-desk.jpg" alt="The ASUS ProArt Display PA32QCV on my desk" width="1200" height="800" loading="lazy" />
+  </a>
+  <div class="pk-buy-body">
+    <p class="pk-buy-kicker">The monitor in this post</p>
+    <p class="pk-buy-name">ASUS ProArt Display PA32QCV</p>
+    <ul class="pk-buy-specs">
+      <li class="chip">32-inch 6K</li>
+      <li class="chip">218 PPI</li>
+      <li class="chip">Thunderbolt 4</li>
+    </ul>
+    <p class="pk-buy-desc">A 6016 × 3384 panel at 218 pixels per inch, which is what gives a Mac an exact 2× picture on a 32-inch screen. One Thunderbolt 4 cable carries video, data and up to 96 W of charging.</p>
+    <a class="btn pk-buy-btn" href="https://link.amazon/B0dFwWbOU" target="_blank" rel="sponsored noopener noreferrer">Check Price on Amazon</a>
+    <p class="pk-buy-note">No price shown here because it changes often.</p>
+  </div>
+</div>
+
+<p class="pk-buy-disclosure">As an Amazon Associate I earn from qualifying purchases. The Amazon links in this post are affiliate links: if you buy through one, I may earn a small commission, and you pay the same price.</p>
+
 ## Further Reading
 
 - [ASUS ProArt Display 6K PA32QCV](https://www.asus.com/us/displays-desktops/monitors/proart/proart-display-6k-pa32qcv/) - the manufacturer's page and full specifications
