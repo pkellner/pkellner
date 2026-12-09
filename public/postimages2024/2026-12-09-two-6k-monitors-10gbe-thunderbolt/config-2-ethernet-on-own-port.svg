@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Configuration 2: the 10Gb network adapter on its own MacBook port</title>
+  <desc id="d">The first Thunderbolt port on the MacBook Pro goes to the first ASUS 6K monitor, which is daisy-chained to the second. The second Thunderbolt port goes directly to the QNAP QNA-T310G1S 10Gb SFP+ adapter. The adapter connects over SFP+ at 10 gigabits per second to a QNAP QSW-308-1C switch, which connects over SFP+ at 10 gigabits per second to the QNAP TS-932X NAS. On a side branch, the QNAP switch connects over 10 gigabit Ethernet to a TP-Link TL-SX105 Ethernet switch, which connects two Mac Studios, an M1 Max and an M5 Max. The third Thunderbolt port is free. Measured: write 606.0 megabytes per second, read 990.8 megabytes per second.</desc>
+  <defs>
+    <marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a4acc3"/></marker>
+    <marker id="b2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6fdc4b"/></marker>
+  </defs>
+  <rect width="1200" height="620" rx="22" fill="#0d111b"/>
+  <text x="600" y="50" fill="#eef1f8" font-size="28" font-weight="700" text-anchor="middle">Configuration 2: the network gets its own port</text>
+  <text x="600" y="82" fill="#a4acc3" font-size="17" text-anchor="middle">The monitors stay chained. Only the adapter's cable moved.</text>
+
+  <!-- MacBook with three ports -->
+  <rect x="40" y="118" width="190" height="408" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="135" y="266" fill="#eef1f8" font-size="19" font-weight="700" text-anchor="middle">MacBook Pro</text>
+  <text x="135" y="294" fill="#eef1f8" font-size="17" text-anchor="middle">M4 Max</text>
+  <g font-size="15" fill="#a4acc3" text-anchor="end">
+    <text x="216" y="181">port 1</text>
+    <text x="216" y="351" fill="#6fdc4b">port 2</text>
+    <text x="216" y="485">port 3</text>
+  </g>
+
+  <!-- row 1: monitors -->
+  <line x1="234" y1="176" x2="312" y2="176" stroke="#a4acc3" stroke-width="4" marker-end="url(#b1)"/>
+  <text x="275" y="158" fill="#a4acc3" font-size="16" font-weight="700" text-anchor="middle">40 Gb/s</text>
+  <rect x="320" y="118" width="190" height="116" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="415" y="164" fill="#eef1f8" font-size="19" font-weight="700" text-anchor="middle">ASUS 6K</text>
+  <text x="415" y="190" fill="#eef1f8" font-size="17" text-anchor="middle">monitor 1</text>
+  <text x="415" y="216" fill="#a4acc3" font-size="15" text-anchor="middle">Thunderbolt 4</text>
+  <line x1="514" y1="176" x2="592" y2="176" stroke="#a4acc3" stroke-width="4" marker-end="url(#b1)"/>
+  <text x="555" y="158" fill="#a4acc3" font-size="16" font-weight="700" text-anchor="middle">40 Gb/s</text>
+  <rect x="600" y="118" width="190" height="116" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="695" y="164" fill="#eef1f8" font-size="19" font-weight="700" text-anchor="middle">ASUS 6K</text>
+  <text x="695" y="190" fill="#eef1f8" font-size="17" text-anchor="middle">monitor 2</text>
+  <text x="695" y="216" fill="#a4acc3" font-size="15" text-anchor="middle">Thunderbolt 4</text>
+  <text x="830" y="170" fill="#a4acc3" font-size="16">This cable now carries</text>
+  <text x="830" y="194" fill="#a4acc3" font-size="16">pictures and nothing else</text>
+
+  <!-- row 2: the network -->
+  <line x1="234" y1="346" x2="312" y2="346" stroke="#6fdc4b" stroke-width="7" marker-end="url(#b2)"/>
+  <text x="275" y="327" fill="#6fdc4b" font-size="16" font-weight="700" text-anchor="middle">40 Gb/s</text>
+  <rect x="320" y="288" width="170" height="116" rx="16" fill="#12240f" stroke="#6fdc4b" stroke-width="3"/>
+  <text x="405" y="334" fill="#eef1f8" font-size="19" font-weight="700" text-anchor="middle">SFP+ adapter</text>
+  <text x="405" y="360" fill="#eef1f8" font-size="15" text-anchor="middle">QNAP QNA-T310G1S</text>
+  <text x="405" y="386" fill="#a4acc3" font-size="15" text-anchor="middle">on its own cable</text>
+  <line x1="494" y1="346" x2="548" y2="346" stroke="#a4acc3" stroke-width="4" marker-end="url(#b1)"/>
+  <text x="521" y="310" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">SFP+</text>
+  <text x="521" y="327" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">10 Gb/s</text>
+  <rect x="556" y="288" width="150" height="116" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="631" y="334" fill="#eef1f8" font-size="18" font-weight="700" text-anchor="middle">SFP+ switch</text>
+  <text x="631" y="360" fill="#eef1f8" font-size="17" text-anchor="middle">QNAP</text>
+  <text x="631" y="386" fill="#a4acc3" font-size="15" text-anchor="middle">QSW-308-1C</text>
+  <line x1="710" y1="346" x2="764" y2="346" stroke="#a4acc3" stroke-width="4" marker-end="url(#b1)"/>
+  <text x="737" y="310" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">SFP+</text>
+  <text x="737" y="327" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">10 Gb/s</text>
+  <rect x="772" y="288" width="170" height="116" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="857" y="334" fill="#eef1f8" font-size="19" font-weight="700" text-anchor="middle">NAS</text>
+  <text x="857" y="360" fill="#eef1f8" font-size="17" text-anchor="middle">QNAP TS-932X</text>
+  <text x="857" y="386" fill="#a4acc3" font-size="15" text-anchor="middle">SMB share</text>
+
+  <!-- result -->
+  <rect x="962" y="288" width="198" height="116" rx="14" fill="#12240f" stroke="#6fdc4b" stroke-width="2"/>
+  <text x="1061" y="318" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">MEASURED TO THE NAS</text>
+  <text x="1061" y="352" fill="#eef1f8" font-size="20" font-weight="800" text-anchor="middle">Write 606.0 MB/s</text>
+  <text x="1061" y="380" fill="#eef1f8" font-size="20" font-weight="800" text-anchor="middle">Read 990.8 MB/s</text>
+
+  <!-- side branch: the Ethernet switch and the two Mac Studios -->
+  <line x1="631" y1="406" x2="631" y2="438" stroke="#a4acc3" stroke-width="3"/>
+  <text x="645" y="428" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="start">Ethernet · 10 Gb/s</text>
+  <rect x="556" y="440" width="150" height="86" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="631" y="470" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="middle">Ethernet switch</text>
+  <text x="631" y="494" fill="#eef1f8" font-size="16" text-anchor="middle">TP-Link</text>
+  <text x="631" y="516" fill="#a4acc3" font-size="15" text-anchor="middle">TL-SX105</text>
+  <line x1="708" y1="483" x2="798" y2="483" stroke="#a4acc3" stroke-width="3"/>
+  <text x="753" y="459" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">Ethernet</text>
+  <text x="753" y="476" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle">10 Gb/s</text>
+  <rect x="800" y="440" width="150" height="86" rx="16" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
+  <text x="875" y="470" fill="#eef1f8" font-size="18" font-weight="700" text-anchor="middle">2 Mac Studios</text>
+  <text x="875" y="494" fill="#eef1f8" font-size="16" text-anchor="middle">M1 Max · M5 Max</text>
+  <text x="875" y="516" fill="#a4acc3" font-size="15" text-anchor="middle">AI processing</text>
+
+  <!-- row 3: free port -->
+  <line x1="234" y1="480" x2="312" y2="480" stroke="#2c3349" stroke-width="4" stroke-dasharray="7 7"/>
+  <rect x="320" y="452" width="216" height="56" rx="14" fill="none" stroke="#2c3349" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="428" y="475" fill="#a4acc3" font-size="15" text-anchor="middle">still free, and still a full</text>
+  <text x="428" y="495" fill="#a4acc3" font-size="15" text-anchor="middle">Thunderbolt 5 port</text>
+
+  <text x="600" y="582" fill="#a4acc3" font-size="17" text-anchor="middle">Two cables into the Mac instead of one. Writes to the NAS are five times faster.</text>
+</svg>

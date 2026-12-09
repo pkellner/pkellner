@@ -20,6 +20,8 @@ I replaced two 32-inch 4K [Dell U3219Q](https://link.amazon/B08kghxJp) monitors 
 
 ---
 
+> **Follow-up, December 9, 2026:** A reader asked how these two monitors are cabled to the Mac, and testing the answer turned up a surprise. Chaining both monitors and a 10Gb Ethernet adapter off one Thunderbolt port cut my NAS write speed to a fifth. The details are in [Two 6K Monitors and 10Gb Ethernet on a Mac: The Thunderbolt Bottleneck I Did Not Expect](/2026/12/09/two-6k-monitors-10gb-ethernet-thunderbolt-bandwidth/).
+
 ![A 6K ASUS ProArt PA32QCV on the left and a 4K Dell U3219Q on the right, both 31.5 inches and both showing the same macOS desktop](/postimages2024/2026-12-07-6k-vs-4k-monitors/hero-6k-vs-4k-side-by-side.jpg)
 
 ## Two monitors that look identical until you lean in

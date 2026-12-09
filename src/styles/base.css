@@ -763,6 +763,11 @@ html { scroll-padding-top: 90px; }
 @media (max-width: 620px) {
   .pk-prose figure.pk-fig.alignright, .pk-prose figure.pk-fig.alignleft { float: none; width: 100%; margin: 1.8em 0; }
 }
+/* Two pictures side by side, each with its own caption: <div class="pk-pair"> around two
+   <figure class="pk-fig">. On a phone they stack. */
+.pk-prose .pk-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: start; margin: 1.8em 0; }
+.pk-prose .pk-pair figure.pk-fig { margin: 0; }
+@media (max-width: 620px) { .pk-prose .pk-pair { grid-template-columns: minmax(0, 1fr); } }
 /* A product card in a post: <div class="pk-buy"> holds a picture, a few facts and one button.
    It uses the theme's own tokens, so it follows light and dark, and stacks on a phone. */
 .pk-buy { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 26px; align-items: center; margin: 1.8em 0 1.1em; padding: 22px; border: 2px solid var(--line); border-radius: 22px; background: var(--surface); box-shadow: var(--pop); }

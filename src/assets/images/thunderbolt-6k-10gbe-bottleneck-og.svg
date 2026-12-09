@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d111b"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <text x="600" y="62" fill="#a4acc3" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="3">TWO 6K MONITORS + 10Gb ETHERNET + ONE THUNDERBOLT CABLE</text>
+
+  <!-- left panel: everything on one cable -->
+  <rect x="60" y="100" width="480" height="330" rx="26" fill="#2a2008" stroke="#eba50c" stroke-width="4"/>
+  <text x="300" y="150" fill="#eba50c" font-size="26" font-weight="700" text-anchor="middle">Ethernet on the monitor chain</text>
+  <!-- chain: mac - monitor - monitor - adapter -->
+  <g stroke="#eba50c" stroke-width="5" fill="none">
+    <line x1="150" y1="212" x2="196" y2="212"/>
+    <line x1="286" y1="212" x2="322" y2="212"/>
+    <line x1="412" y1="212" x2="442" y2="212"/>
+  </g>
+  <rect x="96" y="196" width="54" height="32" rx="6" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <rect x="88" y="230" width="70" height="6" rx="3" fill="#eef1f8"/>
+  <rect x="196" y="176" width="90" height="60" rx="8" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <rect x="234" y="236" width="14" height="14" fill="#eef1f8"/>
+  <rect x="216" y="250" width="50" height="6" rx="3" fill="#eef1f8"/>
+  <text x="241" y="214" fill="#eef1f8" font-size="20" font-weight="700" text-anchor="middle">6K</text>
+  <rect x="322" y="176" width="90" height="60" rx="8" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <rect x="360" y="236" width="14" height="14" fill="#eef1f8"/>
+  <rect x="342" y="250" width="50" height="6" rx="3" fill="#eef1f8"/>
+  <text x="367" y="214" fill="#eef1f8" font-size="20" font-weight="700" text-anchor="middle">6K</text>
+  <rect x="442" y="194" width="62" height="36" rx="8" fill="#eba50c"/>
+  <text x="473" y="219" fill="#0d111b" font-size="17" font-weight="700" text-anchor="middle">10GbE</text>
+  <text x="300" y="356" fill="#ffffff" font-size="92" font-weight="700" text-anchor="middle">120.8</text>
+  <text x="300" y="402" fill="#eef1f8" font-size="26" text-anchor="middle">MB/s writing to my NAS</text>
+
+  <!-- arrow -->
+  <path d="M556 265 H628" stroke="#eef1f8" stroke-width="8" fill="none"/>
+  <path d="M624 245 L652 265 L624 285 Z" fill="#eef1f8"/>
+  <text x="602" y="232" fill="#eef1f8" font-size="34" font-weight="700" text-anchor="middle">5×</text>
+
+  <!-- right panel: ethernet on its own port -->
+  <rect x="660" y="100" width="480" height="330" rx="26" fill="#12240f" stroke="#6fdc4b" stroke-width="4"/>
+  <text x="900" y="150" fill="#6fdc4b" font-size="26" font-weight="700" text-anchor="middle">Ethernet on its own port</text>
+  <g stroke="#eef1f8" stroke-width="5" fill="none">
+    <path d="M770 204 H836"/>
+    <line x1="926" y1="212" x2="962" y2="212"/>
+  </g>
+  <path d="M770 220 H800 V274 H862" stroke="#6fdc4b" stroke-width="5" fill="none"/>
+  <rect x="716" y="196" width="54" height="32" rx="6" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <rect x="708" y="230" width="70" height="6" rx="3" fill="#eef1f8"/>
+  <rect x="836" y="176" width="90" height="60" rx="8" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <text x="881" y="214" fill="#eef1f8" font-size="20" font-weight="700" text-anchor="middle">6K</text>
+  <rect x="962" y="176" width="90" height="60" rx="8" fill="#1a2236" stroke="#eef1f8" stroke-width="3"/>
+  <rect x="1000" y="236" width="14" height="14" fill="#eef1f8"/>
+  <rect x="982" y="250" width="50" height="6" rx="3" fill="#eef1f8"/>
+  <text x="1007" y="214" fill="#eef1f8" font-size="20" font-weight="700" text-anchor="middle">6K</text>
+  <rect x="862" y="256" width="62" height="36" rx="8" fill="#6fdc4b"/>
+  <text x="893" y="281" fill="#0d111b" font-size="17" font-weight="700" text-anchor="middle">10GbE</text>
+  <text x="900" y="372" fill="#ffffff" font-size="92" font-weight="700" text-anchor="middle">606.0</text>
+  <text x="900" y="412" fill="#eef1f8" font-size="26" text-anchor="middle">MB/s writing to my NAS</text>
+
+  <text x="600" y="512" fill="#ffffff" font-size="44" font-weight="700" text-anchor="middle">The Thunderbolt Bottleneck I Did Not Expect</text>
+  <text x="600" y="566" fill="#00d4aa" font-size="26" text-anchor="middle">Same Mac, same monitors, same adapter. One cable moved.</text>
+</svg>
