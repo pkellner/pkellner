@@ -7,7 +7,7 @@
 
   <!-- direction 1: toward the monitors (22 px per Gb/s from x=250) -->
   <text x="230" y="166" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">Mac to monitors</text>
-  <text x="230" y="188" fill="#a4acc3" font-size="15" text-anchor="end">the direction NAS writes travel</text>
+  <text x="230" y="188" fill="#a4acc3" font-size="15" text-anchor="end">the direction the Mac sends in</text>
   <path d="M250 146 H737.4 V198 H250 Z" fill="#eba50c"/>
   <path d="M739.4 146 H1118 V198 H739.4 Z" fill="#eba50c"/>
   <path d="M1120 146 H1126 Q1130 146 1130 150 V194 Q1130 198 1126 198 H1120 Z" fill="#33405f"/>
@@ -18,12 +18,12 @@
 
   <!-- direction 2: back toward the Mac -->
   <text x="230" y="278" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">Monitors to Mac</text>
-  <text x="230" y="300" fill="#a4acc3" font-size="15" text-anchor="end">the direction NAS reads travel</text>
+  <text x="230" y="300" fill="#a4acc3" font-size="15" text-anchor="end">the direction the Mac receives in</text>
   <path d="M250 258 H261 V310 H250 Z" fill="#a4acc3"/>
   <path d="M263 258 H1126 Q1130 258 1130 262 V306 Q1130 310 1126 310 H263 Z" fill="#33405f"/>
   <text x="696" y="291" fill="#eef1f8" font-size="18" font-weight="800" text-anchor="middle">39.5 Gb/s not set aside</text>
   <path d="M255 314 L255 334" stroke="#a4acc3" stroke-width="2"/>
   <text x="250" y="354" fill="#eef1f8" font-size="16" font-weight="700">0.5 Gb/s set aside</text>
 
-  <text x="600" y="400" fill="#a4acc3" font-size="16" text-anchor="middle">Read from the I/O Registry with the Ethernet adapter on its own port. Units and directions are my reading of unlabeled fields.</text>
+  <text x="600" y="400" fill="#a4acc3" font-size="16" text-anchor="middle">Read from the I/O Registry. The values barely differ between the two configurations. Units and directions are my reading.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="t">Configuration 1: the 10Gb network adapter at the end of the monitor chain</title>
-  <desc id="d">One Thunderbolt cable leaves the MacBook Pro and goes to the first ASUS 6K monitor. A second cable goes from that monitor to the second ASUS 6K monitor, and a third from the second monitor to the QNAP QNA-T310G1S 10Gb SFP+ adapter. The adapter connects over SFP+ at 10 gigabits per second to a QNAP QSW-308-1C switch, which connects over SFP+ at 10 gigabits per second to the QNAP TS-932X NAS. On a side branch, the QNAP switch connects over 10 gigabit Ethernet to a TP-Link TL-SX105 Ethernet switch, which connects two Mac Studios, an M1 Max and an M5 Max. Both displays and all network data share the 40 gigabit per second cable between the Mac and the first monitor. Measured: write 120.8 megabytes per second, read 582.2 megabytes per second.</desc>
+  <desc id="d">One Thunderbolt cable leaves the MacBook Pro and goes to the first ASUS 6K monitor. A second cable goes from that monitor to the second ASUS 6K monitor, and a third from the second monitor to the QNAP QNA-T310G1S 10Gb SFP+ adapter. The adapter connects over SFP+ at 10 gigabits per second to a QNAP QSW-308-1C switch, which connects over SFP+ at 10 gigabits per second to the QNAP TS-932X NAS. On a side branch, the QNAP switch connects over 10 gigabit Ethernet to a TP-Link TL-SX105 Ethernet switch, which connects two Mac Studios, an M1 Max and an M5 Max. Both displays and all network data share the 40 gigabit per second cable between the Mac and the first monitor. Measured over the network: send 0.92 gigabits per second, receive 5.50 gigabits per second.</desc>
   <defs>
     <marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#eba50c"/></marker>
     <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a4acc3"/></marker>
@@ -67,12 +67,12 @@
   <path d="M248 214 L248 330" stroke="#eba50c" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
   <rect x="40" y="330" width="560" height="68" rx="14" fill="#2a2008" stroke="#eba50c" stroke-width="2"/>
   <text x="320" y="358" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="middle">This cable carries both 6K pictures and every byte going to the NAS</text>
-  <text x="320" y="383" fill="#a4acc3" font-size="16" text-anchor="middle">The displays' share is set aside first. The network gets what is left.</text>
+  <text x="320" y="383" fill="#a4acc3" font-size="16" text-anchor="middle">The pictures go first. The network gets what is left.</text>
 
   <!-- result -->
   <rect x="40" y="414" width="560" height="68" rx="14" fill="#1a2236" stroke="#2c3349" stroke-width="2"/>
-  <text x="320" y="442" fill="#a4acc3" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">MEASURED TO THE NAS</text>
-  <text x="320" y="469" fill="#eef1f8" font-size="21" font-weight="800" text-anchor="middle">Write 120.8 MB/s · Read 582.2 MB/s</text>
+  <text x="320" y="442" fill="#a4acc3" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">MEASURED OVER THE NETWORK</text>
+  <text x="320" y="469" fill="#eef1f8" font-size="21" font-weight="800" text-anchor="middle">Send 0.92 Gb/s · Receive 5.50 Gb/s</text>
 
-  <text x="600" y="536" fill="#a4acc3" font-size="17" text-anchor="middle">Tidy: one cable into the Mac. Slow: writes to the NAS ran at about a fifth of the speed.</text>
+  <text x="600" y="536" fill="#a4acc3" font-size="17" text-anchor="middle">Tidy: one cable into the Mac. Slow: the Mac could send at a tenth of the speed.</text>
 </svg>

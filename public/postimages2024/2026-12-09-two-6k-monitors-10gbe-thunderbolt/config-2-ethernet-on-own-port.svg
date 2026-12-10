@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="t">Configuration 2: the 10Gb network adapter on its own MacBook port</title>
-  <desc id="d">The first Thunderbolt port on the MacBook Pro goes to the first ASUS 6K monitor, which is daisy-chained to the second. The second Thunderbolt port goes directly to the QNAP QNA-T310G1S 10Gb SFP+ adapter. The adapter connects over SFP+ at 10 gigabits per second to a QNAP QSW-308-1C switch, which connects over SFP+ at 10 gigabits per second to the QNAP TS-932X NAS. On a side branch, the QNAP switch connects over 10 gigabit Ethernet to a TP-Link TL-SX105 Ethernet switch, which connects two Mac Studios, an M1 Max and an M5 Max. The third Thunderbolt port is free. Measured: write 606.0 megabytes per second, read 990.8 megabytes per second.</desc>
+  <desc id="d">The first Thunderbolt port on the MacBook Pro goes to the first ASUS 6K monitor, which is daisy-chained to the second. The second Thunderbolt port goes directly to the QNAP QNA-T310G1S 10Gb SFP+ adapter. The adapter connects over SFP+ at 10 gigabits per second to a QNAP QSW-308-1C switch, which connects over SFP+ at 10 gigabits per second to the QNAP TS-932X NAS. On a side branch, the QNAP switch connects over 10 gigabit Ethernet to a TP-Link TL-SX105 Ethernet switch, which connects two Mac Studios, an M1 Max and an M5 Max. The third Thunderbolt port is free. Measured over the network: send 9.23 gigabits per second, receive 9.41 gigabits per second.</desc>
   <defs>
     <marker id="b1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a4acc3"/></marker>
     <marker id="b2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6fdc4b"/></marker>
@@ -59,9 +59,9 @@
 
   <!-- result -->
   <rect x="962" y="288" width="198" height="116" rx="14" fill="#12240f" stroke="#6fdc4b" stroke-width="2"/>
-  <text x="1061" y="318" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">MEASURED TO THE NAS</text>
-  <text x="1061" y="352" fill="#eef1f8" font-size="20" font-weight="800" text-anchor="middle">Write 606.0 MB/s</text>
-  <text x="1061" y="380" fill="#eef1f8" font-size="20" font-weight="800" text-anchor="middle">Read 990.8 MB/s</text>
+  <text x="1061" y="318" fill="#a4acc3" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">OVER THE NETWORK</text>
+  <text x="1061" y="352" fill="#eef1f8" font-size="19" font-weight="800" text-anchor="middle">Send 9.23 Gb/s</text>
+  <text x="1061" y="380" fill="#eef1f8" font-size="19" font-weight="800" text-anchor="middle">Receive 9.41 Gb/s</text>
 
   <!-- side branch: the Ethernet switch and the two Mac Studios -->
   <line x1="631" y1="406" x2="631" y2="438" stroke="#a4acc3" stroke-width="3"/>
@@ -84,5 +84,5 @@
   <text x="428" y="475" fill="#a4acc3" font-size="15" text-anchor="middle">still free, and still a full</text>
   <text x="428" y="495" fill="#a4acc3" font-size="15" text-anchor="middle">Thunderbolt 5 port</text>
 
-  <text x="600" y="582" fill="#a4acc3" font-size="17" text-anchor="middle">Two cables into the Mac instead of one. Writes to the NAS are five times faster.</text>
+  <text x="600" y="582" fill="#a4acc3" font-size="17" text-anchor="middle">Two cables into the Mac instead of one. The Mac sends ten times faster.</text>
 </svg>
