@@ -9,7 +9,7 @@ ogImage: /images/thunderbolt-6k-10gbe-bottleneck-og.png
 
 ## TL;DR
 
-A reader asked whether my two [6K monitors](/2026/12/07/why-i-replaced-two-4k-monitors-with-two-6k-monitors/) need one cable to the Mac or two, so I tried one: both monitors and my 10Gb network adapter chained off a single Thunderbolt port. It worked, and the Mac could then send data at only 0.92 Gb/s, against 9.23 Gb/s with the adapter on its own port. The pictures for the two monitors fill the cable, and I know that because [sending the monitors less picture](#the-test-that-changed-my-explanation) gave the network its speed back.
+A reader asked whether my two [6K monitors](/2026/12/07/why-i-replaced-two-4k-monitors-with-two-6k-monitors/) need one cable to the Mac or two, so I tried one: both monitors and my 10Gb network adapter chained off a single Thunderbolt port. It worked, and the Mac could then send data at only 0.92 Gb/s, against 9.23 Gb/s with the adapter on its own port. The pictures for the two monitors fill the cable, and I know that because [sending the monitors less picture](#proving-it-send-the-monitors-less-picture) gave the network its speed back.
 
 ---
 
@@ -196,7 +196,7 @@ It is tempting to do the sums with that 3:1:
 
 34.43 is less than 40. By this table everything fits with room to spare, and the network should not have slowed down at all.
 
-It slowed down by a factor of ten, so the table is wrong, and the wrong part is the 3:1. Nothing obliges the Mac to compress that hard. If about 1 Gb/s was left for the network, the pictures were taking close to 39 of the 40, and 73.29 squeezed into 39 is a compression of roughly 1.9:1. The next section shows where the Mac says the same thing.
+It slowed down by a factor of ten, so 3:1 is not the ratio in use on my desk. Nothing obliges the Mac to compress that hard. If about 1 Gb/s was left for the network, the pictures were taking close to 39 of the 40, and 73.29 squeezed into 39 is a compression of roughly 1.9:1. The next section shows where the Mac says the same thing.
 
 ## What my Mac says about that cable
 
@@ -234,7 +234,7 @@ Two more observations about these fields, because they matter in the next sectio
 
 There is a public example of the same squeeze, and it comes from Intel's own engineers. The Linux Thunderbolt driver had to be adjusted so that two displays could both get an HBR2 link on a 40 Gb/s cable, and the [commit message](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f0b94c1c5c7994a74e487f43c91cfc922105a423) lays out the budget: 17,280 Mb/s for each display tunnel, and 1,350 Mb/s reserved for USB and PCIe together, for a total of 35,910 out of a usable 36,000. That is Linux, not macOS, and I am not claiming the two behave the same. It does show that "two big displays leave about a gigabit for everything else" is a known outcome of the design and not something peculiar to my desk.
 
-## The test that changed my explanation
+## Proving it: send the monitors less picture
 
 Everything so far says the pictures and the network are competing for one direction of one cable. That is still only a story that fits. To test it, change the pictures and see whether the network changes.
 
@@ -257,9 +257,9 @@ These are single 6-second readings, so trust the pattern more than the last digi
 
 That is the cause, tested directly: the two 60 Hz pictures were using almost all of the outbound half of the cable.
 
-It also corrected me. I first wrote this post believing that the allocation numbers in the last section explained the leftover by themselves: 39.5 allocated, half a gigabit left, case closed. During this test I read those numbers again in every state, and **they never changed**. They said 396, 174, 221 and 171 with both monitors at 30 Hz, exactly as at 60 Hz, while the network was running five times faster.
+One more thing came out of this test. I read the allocation numbers from the last section again in every state, and **they never changed**. They said 396, 174, 221 and 171 with both monitors at 30 Hz, exactly as at 60 Hz, while the network was running five times faster.
 
-So the allocations are not what the pictures use. My reading now is that each one is a ceiling, sized from the DisplayPort link the monitor agreed to when it was plugged in, and that the network gets whatever the pictures leave unused under that ceiling. At 60 Hz these pictures use nearly all of it. At 30 Hz they use less, and the network picks up the difference.
+So the allocations are not what the pictures use. My reading is that each one is a ceiling, sized from the DisplayPort link the monitor agreed to when it was plugged in, and that the network gets whatever the pictures leave unused under that ceiling. At 60 Hz these pictures use nearly all of it. At 30 Hz they use less, and the network picks up the difference.
 
 I also have to say plainly that 30 Hz is not a fix. Nobody wants a 30 Hz desktop. It is a test.
 
@@ -385,8 +385,6 @@ That gives me a network link running at everything 10Gb can do in both direction
 None of this changes why I bought the monitors. The sharper text, the exact 2× picture and the honest pixels in Photoshop are all still there, and the daisy chain between the two monitors works well.
 
 What I learned is that the number printed next to a computer's port describes the computer. The speed you get is decided by every device along the cable and by how they share it, and two 6K pictures at 60 Hz take almost all of a 40 Gb/s cable. A monitor like that is not a good place to hang a fast network card.
-
-I also learned something about my own first draft. I had an explanation that fit two screenshots, and it was partly wrong. It took a test that could have proved it wrong to find out which part.
 
 Justin, the short answer to your question is two cables. Thank you for asking it. I would not have found any of this otherwise.
 
