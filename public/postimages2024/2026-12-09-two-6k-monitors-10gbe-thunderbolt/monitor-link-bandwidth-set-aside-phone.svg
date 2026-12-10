@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" width="360" height="540" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">How much of the 40 gigabit per second cable to the first monitor macOS sets aside</title>
+  <desc id="d">Two bars, each 40 gigabits per second long. In the direction of the monitors, 39.5 is set aside: about 22 for the first monitor&#x27;s picture and 17.3 for the second monitor&#x27;s picture, leaving 0.5. In the direction back toward the Mac, 0.5 is set aside and 39.5 is not.</desc>
+  <rect width="360" height="540" rx="18" fill="#0d111b"/>
+  <text x="16" y="42" font-size="20" font-weight="700" fill="#eef1f8">The cable from my Mac</text>
+  <text x="16" y="67" font-size="20" font-weight="700" fill="#eef1f8">to the first monitor,</text>
+  <text x="16" y="92" font-size="20" font-weight="700" fill="#eef1f8">as macOS reports it</text>
+  <text x="16" y="122" font-size="13" fill="#a4acc3">Each bar is the full 40 Gb/s. Amber is</text>
+  <text x="16" y="140" font-size="13" fill="#a4acc3">bandwidth set aside for the two pictures.</text>
+  <text x="16" y="182" font-size="15" font-weight="700" fill="#eef1f8">Mac to monitors</text>
+  <text x="16" y="201" font-size="13" fill="#a4acc3">the direction the Mac sends in</text>
+  <path d="M22 214 H192.1 V266 H22 Q16 266 16 260 V220 Q16 214 22 214 Z" fill="#eba50c"/>
+  <path d="M194.1 214 H336 V266 H194.1 Z" fill="#eba50c"/>
+  <path d="M338 214 H338 Q344 214 344 220 V260 Q344 266 338 266 H338 Z" fill="#33405f"/>
+  <text x="104.1" y="237" font-size="13" font-weight="700" fill="#0d111b" text-anchor="middle">Monitor 1&#x27;s picture</text>
+  <text x="104.1" y="254" font-size="13" font-weight="600" fill="#0d111b" text-anchor="middle">about 22 Gb/s</text>
+  <text x="265.1" y="237" font-size="13" font-weight="700" fill="#0d111b" text-anchor="middle">Monitor 2&#x27;s picture</text>
+  <text x="265.1" y="254" font-size="13" font-weight="600" fill="#0d111b" text-anchor="middle">17.3 Gb/s</text>
+  <path d="M341 270 V280" stroke="#a4acc3" stroke-width="1.5"/>
+  <text x="344" y="296" font-size="13.5" font-weight="600" fill="#eef1f8" text-anchor="end">0.5 Gb/s not set aside</text>
+  <text x="16" y="330" font-size="15" font-weight="700" fill="#eef1f8">Monitors to Mac</text>
+  <text x="16" y="349" font-size="13" fill="#a4acc3">the direction the Mac receives in</text>
+  <path d="M22 362 H22 V414 H22 Q16 414 16 408 V368 Q16 362 22 362 Z" fill="#a4acc3"/>
+  <path d="M24 362 H338 Q344 362 344 368 V408 Q344 414 338 414 H24 Z" fill="#33405f"/>
+  <text x="184" y="393.3" font-size="15" font-weight="700" fill="#eef1f8" text-anchor="middle">39.5 Gb/s not set aside</text>
+  <path d="M19 418 V428" stroke="#a4acc3" stroke-width="1.5"/>
+  <text x="16" y="444" font-size="13.5" font-weight="600" fill="#eef1f8">0.5 Gb/s set aside</text>
+  <text x="16" y="476" font-size="13" fill="#a4acc3">Read from the I/O Registry. The values barely</text>
+  <text x="16" y="495" font-size="13" fill="#a4acc3">differ between the two configurations.</text>
+  <text x="16" y="514" font-size="13" fill="#a4acc3">Units and directions are my reading.</text>
+</svg>

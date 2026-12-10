@@ -1,39 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 698" width="1200" height="698" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
   <title id="t">Network speed on the monitor chain at 60 Hz and 30 Hz</title>
-  <desc id="d">Bar chart in gigabits per second with the adapter on the monitor chain. Both monitors at 60 hertz: send 0.92, receive 5.50. One monitor at 30 hertz: send 1.81, receive 9.41. The other monitor at 30 hertz: send 3.95, receive 9.38. Both at 30 hertz: send 4.83, receive 9.41.</desc>
-  <rect width="1200" height="698" rx="22" fill="#0d111b"/>
-  <text x="600" y="50" fill="#eef1f8" font-size="28" font-weight="700" text-anchor="middle">Send the monitors less picture and the network speeds up</text>
-  <text x="600" y="82" fill="#a4acc3" font-size="17" text-anchor="middle">Same cables throughout. Only the refresh rate of the monitors changed. One 6-second reading per bar.</text>
-  <g font-size="16" fill="#eef1f8"><rect x="300" y="108" width="18" height="18" rx="4" fill="#338ced"/><text x="326" y="123">Out of the Mac: send</text><rect x="600" y="108" width="18" height="18" rx="4" fill="#e76624"/><text x="626" y="123">Into the Mac: receive</text></g>
-  <text x="310" y="176" fill="#eef1f8" font-size="19" font-weight="700">Network only (iperf3 to a Mac Studio), in Gb/s, adapter on the monitor chain</text>
-  <g stroke="#232a3d" stroke-width="1"><line x1="467.5" y1="210" x2="467.5" y2="604"/><line x1="625.0" y1="210" x2="625.0" y2="604"/><line x1="782.5" y1="210" x2="782.5" y2="604"/><line x1="940.0" y1="210" x2="940.0" y2="604"/></g>
-  <line x1="310" y1="210" x2="310" y2="604" stroke="#4a5370" stroke-width="2"/>
-  <line x1="1097.5" y1="210" x2="1097.5" y2="604" stroke="#a4acc3" stroke-width="2" stroke-dasharray="6 6"/>
-  <text x="1097.5" y="200" fill="#a4acc3" font-size="15" font-weight="700" text-anchor="end">a 10Gb link carries 10 at most</text>
-  <text x="290" y="253" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">Both monitors</text>
-  <text x="290" y="275" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">at 60 Hz</text>
-  <path d="M310 222 H378.4 Q382.4 222 382.4 226 V250 Q382.4 254 378.4 254 H310 Z" fill="#338ced"/>
-  <text x="394.4" y="244" fill="#eef1f8" font-size="18" font-weight="800">0.92</text>
-  <path d="M310 260 H739.1 Q743.1 260 743.1 264 V288 Q743.1 292 739.1 292 H310 Z" fill="#e76624"/>
-  <text x="755.1" y="282" fill="#eef1f8" font-size="18" font-weight="800">5.50</text>
-  <text x="290" y="353" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">One monitor</text>
-  <text x="290" y="375" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">at 30 Hz</text>
-  <path d="M310 322 H448.5 Q452.5 322 452.5 326 V350 Q452.5 354 448.5 354 H310 Z" fill="#338ced"/>
-  <text x="464.5" y="344" fill="#eef1f8" font-size="18" font-weight="800">1.81</text>
-  <path d="M310 360 H1047.0 Q1051.0 360 1051.0 364 V388 Q1051.0 392 1047.0 392 H310 Z" fill="#e76624"/>
-  <text x="1039.0" y="382" fill="#0d111b" font-size="18" font-weight="800" text-anchor="end">9.41</text>
-  <text x="290" y="453" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">The other monitor</text>
-  <text x="290" y="475" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">at 30 Hz</text>
-  <path d="M310 422 H617.1 Q621.1 422 621.1 426 V450 Q621.1 454 617.1 454 H310 Z" fill="#338ced"/>
-  <text x="633.1" y="444" fill="#eef1f8" font-size="18" font-weight="800">3.95</text>
-  <path d="M310 460 H1044.7 Q1048.7 460 1048.7 464 V488 Q1048.7 492 1044.7 492 H310 Z" fill="#e76624"/>
-  <text x="1036.7" y="482" fill="#0d111b" font-size="18" font-weight="800" text-anchor="end">9.38</text>
-  <text x="290" y="553" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">Both monitors</text>
-  <text x="290" y="575" fill="#eef1f8" font-size="17" font-weight="700" text-anchor="end">at 30 Hz</text>
-  <path d="M310 522 H686.4 Q690.4 522 690.4 526 V550 Q690.4 554 686.4 554 H310 Z" fill="#338ced"/>
-  <text x="702.4" y="544" fill="#eef1f8" font-size="18" font-weight="800">4.83</text>
-  <path d="M310 560 H1047.0 Q1051.0 560 1051.0 564 V588 Q1051.0 592 1047.0 592 H310 Z" fill="#e76624"/>
-  <text x="1039.0" y="582" fill="#0d111b" font-size="18" font-weight="800" text-anchor="end">9.41</text>
-  <g fill="#a4acc3" font-size="15" text-anchor="middle"><text x="310.0" y="628">0</text><text x="467.5" y="628">2</text><text x="625.0" y="628">4</text><text x="782.5" y="628">6</text><text x="940.0" y="628">8</text><text x="1097.5" y="628">10 Gb/s</text></g>
-  <text x="600" y="674" fill="#a4acc3" font-size="16" text-anchor="middle">Receiving recovers completely with either monitor at 30 Hz. Sending improves and still does not reach the 9.23 of a separate port.</text>
+  <desc id="d">Bar chart with the adapter on the monitor chain, in gigabits per second. Both monitors at 60 Hz: send 0.92, receive 5.50. One monitor at 30 Hz: send 1.81, receive 9.41. The other monitor at 30 Hz: send 3.95, receive 9.38. Both at 30 Hz: send 4.83, receive 9.41.</desc>
+  <rect width="800" height="560" rx="18" fill="#0d111b"/>
+  <text x="36" y="52" font-size="21" font-weight="700" fill="#eef1f8">Send the monitors less picture and the network speeds up</text>
+  <text x="36" y="78" font-size="13.5" fill="#a4acc3">Same cables throughout. Only the refresh rate of the monitors changed. One 6-second reading per bar.</text>
+  <rect x="36" y="99" width="13" height="13" rx="3" fill="#338ced"/>
+  <text x="57" y="110.5" font-size="13.5" font-weight="600" fill="#eef1f8">Out of the Mac: send</text>
+  <rect x="296" y="99" width="13" height="13" rx="3" fill="#e76624"/>
+  <text x="317" y="110.5" font-size="13.5" font-weight="600" fill="#eef1f8">Into the Mac: receive</text>
+  <text x="36" y="156" font-size="15" font-weight="700" fill="#eef1f8">Network speed in Gb/s, adapter on the monitor chain</text>
+  <text x="764" y="156" font-size="12.5" fill="#a4acc3" text-anchor="end">dashed: the most a 10Gb link carries</text>
+  <text x="196" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">0</text>
+  <path d="M300 172 V454" stroke="#2c3349" stroke-width="1"/>
+  <text x="300" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">2</text>
+  <path d="M404 172 V454" stroke="#2c3349" stroke-width="1"/>
+  <text x="404" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">4</text>
+  <path d="M508 172 V454" stroke="#2c3349" stroke-width="1"/>
+  <text x="508" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">6</text>
+  <path d="M612 172 V454" stroke="#2c3349" stroke-width="1"/>
+  <text x="612" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">8</text>
+  <path d="M716 172 V454" stroke="#a4acc3" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="716" y="472" font-size="12.5" fill="#a4acc3" text-anchor="middle">10 Gb/s</text>
+  <text x="180" y="204.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">Both monitors</text>
+  <text x="180" y="222.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">at 60 Hz</text>
+  <path d="M196 180 H239.8 Q243.8 180 243.8 184 V202 Q243.8 206 239.8 206 H196 Z" fill="#338ced"/>
+  <text x="252.8" y="198.2" font-size="15" font-weight="700" fill="#eef1f8">0.92</text>
+  <path d="M196 209 H478 Q482 209 482 213 V231 Q482 235 478 235 H196 Z" fill="#e76624"/>
+  <text x="491" y="227.2" font-size="15" font-weight="700" fill="#eef1f8">5.50</text>
+  <text x="180" y="277.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">One monitor</text>
+  <text x="180" y="295.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">at 30 Hz</text>
+  <path d="M196 253 H286.1 Q290.1 253 290.1 257 V275 Q290.1 279 286.1 279 H196 Z" fill="#338ced"/>
+  <text x="299.1" y="271.2" font-size="15" font-weight="700" fill="#eef1f8">1.81</text>
+  <path d="M196 282 H681.3 Q685.3 282 685.3 286 V304 Q685.3 308 681.3 308 H196 Z" fill="#e76624"/>
+  <text x="675.3" y="300.2" font-size="15" font-weight="700" fill="#0d111b" text-anchor="end">9.41</text>
+  <text x="180" y="350.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">The other monitor</text>
+  <text x="180" y="368.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">at 30 Hz</text>
+  <path d="M196 326 H397.4 Q401.4 326 401.4 330 V348 Q401.4 352 397.4 352 H196 Z" fill="#338ced"/>
+  <text x="410.4" y="344.2" font-size="15" font-weight="700" fill="#eef1f8">3.95</text>
+  <path d="M196 355 H679.8 Q683.8 355 683.8 359 V377 Q683.8 381 679.8 381 H196 Z" fill="#e76624"/>
+  <text x="673.8" y="373.2" font-size="15" font-weight="700" fill="#0d111b" text-anchor="end">9.38</text>
+  <text x="180" y="423.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">Both monitors</text>
+  <text x="180" y="441.5" font-size="14" font-weight="600" fill="#eef1f8" text-anchor="end">at 30 Hz</text>
+  <path d="M196 399 H443.2 Q447.2 399 447.2 403 V421 Q447.2 425 443.2 425 H196 Z" fill="#338ced"/>
+  <text x="456.2" y="417.2" font-size="15" font-weight="700" fill="#eef1f8">4.83</text>
+  <path d="M196 428 H681.3 Q685.3 428 685.3 432 V450 Q685.3 454 681.3 454 H196 Z" fill="#e76624"/>
+  <text x="675.3" y="446.2" font-size="15" font-weight="700" fill="#0d111b" text-anchor="end">9.41</text>
+  <path d="M196 172 V454" stroke="#a4acc3" stroke-width="1.5"/>
+  <text x="36" y="520" font-size="13.5" fill="#a4acc3">Receiving recovers completely with either monitor at 30 Hz.</text>
+  <text x="36" y="540" font-size="13.5" fill="#a4acc3">Sending improves and still does not reach the 9.23 of a separate port.</text>
 </svg>

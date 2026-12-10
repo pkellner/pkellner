@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 846" width="360" height="846" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Network and NAS speed with the adapter on the monitor chain and on its own port</title>
+  <desc id="d">Two bar charts. Network only, in gigabits per second: with the adapter on the monitor chain the Mac sends at 0.92 and receives at 5.50; on its own Mac port it sends at 9.23 and receives at 9.41. Files on the NAS, in megabytes per second: on the chain, write 105 and read 558; on its own port, write 527 and read 929.</desc>
+  <rect width="360" height="846" rx="18" fill="#0d111b"/>
+  <text x="16" y="42" font-size="20" font-weight="700" fill="#eef1f8">Same Mac, same adapter,</text>
+  <text x="16" y="67" font-size="20" font-weight="700" fill="#eef1f8">same network.</text>
+  <text x="16" y="92" font-size="20" font-weight="700" fill="#eef1f8">One cable moved.</text>
+  <text x="16" y="115" font-size="13" fill="#a4acc3">Averages of three network runs and four</text>
+  <text x="16" y="133" font-size="13" fill="#a4acc3">file runs in each configuration, same day.</text>
+  <rect x="16" y="154" width="13" height="13" rx="3" fill="#338ced"/>
+  <text x="37" y="165.5" font-size="13.5" font-weight="600" fill="#eef1f8">Out of the Mac: send, write</text>
+  <rect x="16" y="176" width="13" height="13" rx="3" fill="#e76624"/>
+  <text x="37" y="187.5" font-size="13.5" font-weight="600" fill="#eef1f8">Into the Mac: receive, read</text>
+  <text x="16" y="229" font-size="15" font-weight="700" fill="#eef1f8">Network only, in Gb/s</text>
+  <text x="16" y="248" font-size="13" fill="#a4acc3">iperf3 to a Mac Studio</text>
+  <text x="16" y="462" font-size="12.5" fill="#a4acc3">0</text>
+  <path d="M156 265 V445" stroke="#2c3349" stroke-width="1"/>
+  <text x="156" y="462" font-size="12.5" fill="#a4acc3" text-anchor="middle">5</text>
+  <path d="M296 265 V445" stroke="#a4acc3" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="296" y="462" font-size="12.5" fill="#a4acc3" text-anchor="middle">10 Gb/s</text>
+  <rect x="14" y="271" width="262" height="21" rx="0" fill="#0d111b"/>
+  <text x="16" y="286" font-size="14" font-weight="600" fill="#eef1f8">Adapter on the monitor chain</text>
+  <path d="M16 295 H37.8 Q41.8 295 41.8 299 V315 Q41.8 319 37.8 319 H16 Z" fill="#338ced"/>
+  <text x="49.8" y="312" font-size="14.5" font-weight="700" fill="#eef1f8">0.92</text>
+  <path d="M16 322 H166 Q170 322 170 326 V342 Q170 346 166 346 H16 Z" fill="#e76624"/>
+  <text x="178" y="339" font-size="14.5" font-weight="700" fill="#eef1f8">5.50</text>
+  <rect x="14" y="362" width="262" height="21" rx="0" fill="#0d111b"/>
+  <text x="16" y="377" font-size="14" font-weight="600" fill="#eef1f8">Adapter on its own Mac port</text>
+  <path d="M16 386 H270.4 Q274.4 386 274.4 390 V406 Q274.4 410 270.4 410 H16 Z" fill="#338ced"/>
+  <text x="265.4" y="403" font-size="14.5" font-weight="700" fill="#0d111b" text-anchor="end">9.23</text>
+  <path d="M16 413 H275.5 Q279.5 413 279.5 417 V433 Q279.5 437 275.5 437 H16 Z" fill="#e76624"/>
+  <text x="270.5" y="430" font-size="14.5" font-weight="700" fill="#0d111b" text-anchor="end">9.41</text>
+  <text x="16" y="513" font-size="15" font-weight="700" fill="#eef1f8">Files on the NAS, in MB/s</text>
+  <text x="16" y="532" font-size="13" fill="#a4acc3">written to and read from an SMB share</text>
+  <text x="16" y="746" font-size="12.5" fill="#a4acc3">0</text>
+  <path d="M128 549 V729" stroke="#2c3349" stroke-width="1"/>
+  <text x="128" y="746" font-size="12.5" fill="#a4acc3" text-anchor="middle">500</text>
+  <path d="M296 549 V729" stroke="#a4acc3" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <text x="296" y="746" font-size="12.5" fill="#a4acc3" text-anchor="middle">1,250 MB/s</text>
+  <rect x="14" y="555" width="262" height="21" rx="0" fill="#0d111b"/>
+  <text x="16" y="570" font-size="14" font-weight="600" fill="#eef1f8">Adapter on the monitor chain</text>
+  <path d="M16 579 H35.5 Q39.5 579 39.5 583 V599 Q39.5 603 35.5 603 H16 Z" fill="#338ced"/>
+  <text x="47.5" y="596" font-size="14.5" font-weight="700" fill="#eef1f8">105</text>
+  <path d="M16 606 H137 Q141 606 141 610 V626 Q141 630 137 630 H16 Z" fill="#e76624"/>
+  <text x="149" y="623" font-size="14.5" font-weight="700" fill="#eef1f8">558</text>
+  <rect x="14" y="646" width="262" height="21" rx="0" fill="#0d111b"/>
+  <text x="16" y="661" font-size="14" font-weight="600" fill="#eef1f8">Adapter on its own Mac port</text>
+  <path d="M16 670 H130 Q134 670 134 674 V690 Q134 694 130 694 H16 Z" fill="#338ced"/>
+  <text x="142" y="687" font-size="14.5" font-weight="700" fill="#eef1f8">527</text>
+  <path d="M16 697 H220.1 Q224.1 697 224.1 701 V717 Q224.1 721 220.1 721 H16 Z" fill="#e76624"/>
+  <text x="232.1" y="714" font-size="14.5" font-weight="700" fill="#eef1f8">929</text>
+  <text x="16" y="787" font-size="13" fill="#a4acc3">Sending is 10 times faster on its own port.</text>
+  <text x="16" y="806" font-size="13" fill="#a4acc3">Writing files is 5 times faster, because</text>
+  <text x="16" y="825" font-size="13" fill="#a4acc3">there the NAS is the limit.</text>
+</svg>

@@ -1,61 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
   <title id="t">Illustration of the TP-Link TL-SX105 10Gb Ethernet switch</title>
-  <desc id="d">A drawing, not a photo: a small metal desktop switch seen from the front, with five Ethernet ports numbered 1 to 5. Each port runs at 100 megabits, 1, 2.5, 5 or 10 gigabits per second.</desc>
-  <defs>
-    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#323c5c"/>
-      <stop offset="1" stop-color="#1a2236"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="800" rx="22" fill="#0d111b"/>
-  <text x="600" y="110" fill="#a4acc3" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="3">5-PORT 10Gb ETHERNET SWITCH</text>
-
-  <ellipse cx="600" cy="512" rx="470" ry="22" fill="#05070c"/>
-  <rect x="130" y="230" width="940" height="270" rx="26" fill="url(#box)" stroke="#4a5576" stroke-width="3"/>
-  <rect x="130" y="230" width="940" height="16" rx="8" fill="#46527a" opacity="0.6"/>
-
-  <circle cx="186" cy="300" r="8" fill="#6fdc4b"/>
-  <text x="206" y="308" fill="#a4acc3" font-size="20">Power</text>
-  <text x="170" y="388" fill="#eef1f8" font-size="34" font-weight="800">10G</text>
-  <text x="170" y="424" fill="#a4acc3" font-size="20">TL-SX105</text>
-
-  <g>
-    <circle cx="374" cy="300" r="7" fill="#6fdc4b"/>
-    <circle cx="440" cy="300" r="7" fill="#eba50c"/>
-    <rect x="352" y="322" width="110" height="92" rx="10" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-    <path d="M370 414 V370 H388 V352 H426 V370 H444 V414" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-    <text x="407" y="452" fill="#a4acc3" font-size="22" font-weight="700" text-anchor="middle">1</text>
-  </g>
-  <g>
-    <circle cx="506" cy="300" r="7" fill="#6fdc4b"/>
-    <circle cx="572" cy="300" r="7" fill="#eba50c"/>
-    <rect x="484" y="322" width="110" height="92" rx="10" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-    <path d="M502 414 V370 H520 V352 H558 V370 H576 V414" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-    <text x="539" y="452" fill="#a4acc3" font-size="22" font-weight="700" text-anchor="middle">2</text>
-  </g>
-  <g>
-    <circle cx="638" cy="300" r="7" fill="#6fdc4b"/>
-    <circle cx="704" cy="300" r="7" fill="#eba50c"/>
-    <rect x="616" y="322" width="110" height="92" rx="10" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-    <path d="M634 414 V370 H652 V352 H690 V370 H708 V414" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-    <text x="671" y="452" fill="#a4acc3" font-size="22" font-weight="700" text-anchor="middle">3</text>
-  </g>
-  <g>
-    <circle cx="770" cy="300" r="7" fill="#6fdc4b"/>
-    <circle cx="836" cy="300" r="7" fill="#eba50c"/>
-    <rect x="748" y="322" width="110" height="92" rx="10" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-    <path d="M766 414 V370 H784 V352 H822 V370 H840 V414" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-    <text x="803" y="452" fill="#a4acc3" font-size="22" font-weight="700" text-anchor="middle">4</text>
-  </g>
-  <g>
-    <circle cx="902" cy="300" r="7" fill="#6fdc4b"/>
-    <circle cx="968" cy="300" r="7" fill="#eba50c"/>
-    <rect x="880" y="322" width="110" height="92" rx="10" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-    <path d="M898 414 V370 H916 V352 H954 V370 H972 V414" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-    <text x="935" y="452" fill="#a4acc3" font-size="22" font-weight="700" text-anchor="middle">5</text>
-  </g>
-
-  <text x="600" y="620" fill="#eef1f8" font-size="46" font-weight="800" text-anchor="middle">TP-Link TL-SX105</text>
-  <text x="600" y="672" fill="#a4acc3" font-size="26" text-anchor="middle">Each port: 100 Mb/s, 1, 2.5, 5 or 10 Gb/s</text>
-  <text x="600" y="728" fill="#00d4aa" font-size="24" text-anchor="middle">Unmanaged and fanless</text>
+  <desc id="d">A drawing, not a photo: a small desktop switch seen from the front, with five Ethernet ports in a row, each with two status lights above it.</desc>
+  <rect width="360" height="240" rx="18" fill="#0d111b"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343f61"/><stop offset="1" stop-color="#1c2439"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2b5c"/><stop offset="1" stop-color="#0e3f47"/></linearGradient></defs>
+  <ellipse cx="180" cy="148" rx="150" ry="5" fill="#05070c"/><rect x="32" y="56" width="296" height="88" rx="10" fill="url(#g)" stroke="#4a5576" stroke-width="1.5"/><circle cx="54" cy="74" r="3" fill="#6fdc4b"/><text x="48" y="106" font-size="17" font-weight="800" fill="#eef1f8">10G</text><circle cx="112" cy="74" r="2.6" fill="#6fdc4b"/><circle cx="130" cy="74" r="2.6" fill="#eba50c"/><rect x="104" y="83" width="34" height="32" rx="3.5" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><path d="M111 109 V97 H116 V92 H126 V97 H131 V109 Z" fill="#141a2a" stroke="#2c3349" stroke-width="1"/><circle cx="155" cy="74" r="2.6" fill="#6fdc4b"/><circle cx="173" cy="74" r="2.6" fill="#eba50c"/><rect x="147" y="83" width="34" height="32" rx="3.5" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><path d="M154 109 V97 H159 V92 H169 V97 H174 V109 Z" fill="#141a2a" stroke="#2c3349" stroke-width="1"/><circle cx="198" cy="74" r="2.6" fill="#6fdc4b"/><circle cx="216" cy="74" r="2.6" fill="#eba50c"/><rect x="190" y="83" width="34" height="32" rx="3.5" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><path d="M197 109 V97 H202 V92 H212 V97 H217 V109 Z" fill="#141a2a" stroke="#2c3349" stroke-width="1"/><circle cx="241" cy="74" r="2.6" fill="#6fdc4b"/><circle cx="259" cy="74" r="2.6" fill="#eba50c"/><rect x="233" y="83" width="34" height="32" rx="3.5" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><path d="M240 109 V97 H245 V92 H255 V97 H260 V109 Z" fill="#141a2a" stroke="#2c3349" stroke-width="1"/><circle cx="284" cy="74" r="2.6" fill="#6fdc4b"/><circle cx="302" cy="74" r="2.6" fill="#eba50c"/><rect x="276" y="83" width="34" height="32" rx="3.5" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><path d="M283 109 V97 H288 V92 H298 V97 H303 V109 Z" fill="#141a2a" stroke="#2c3349" stroke-width="1"/>
+  <text x="180" y="197" font-size="16.5" font-weight="700" fill="#eef1f8" text-anchor="middle">TP-Link TL-SX105</text>
+  <text x="180" y="218" font-size="12.5" fill="#a4acc3" text-anchor="middle">five Ethernet ports, each up to 10 Gb/s</text>
 </svg>

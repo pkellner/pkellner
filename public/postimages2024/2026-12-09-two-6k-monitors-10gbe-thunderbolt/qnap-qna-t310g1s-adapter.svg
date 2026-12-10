@@ -1,40 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
   <title id="t">Illustration of the QNAP QNA-T310G1S 10Gb SFP+ adapter</title>
   <desc id="d">A drawing, not a photo: a small metal box. A Thunderbolt cable leaves its left side for the computer. Its right side has one SFP+ port, which runs at 10 gigabits per second.</desc>
-  <defs>
-    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#323c5c"/>
-      <stop offset="1" stop-color="#1a2236"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="800" rx="22" fill="#0d111b"/>
-  <text x="600" y="110" fill="#a4acc3" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="3">THUNDERBOLT 3 TO 10Gb SFP+</text>
-
-  <!-- USB-C cable and plug -->
-  <path d="M120 365 H330" stroke="#4a5576" stroke-width="16" stroke-linecap="round" fill="none"/>
-  <rect x="96" y="335" width="92" height="60" rx="14" fill="#323c5c" stroke="#4a5576" stroke-width="3"/>
-  <rect x="62" y="349" width="40" height="32" rx="10" fill="#a4acc3"/>
-  <text x="142" y="444" fill="#a4acc3" font-size="24" text-anchor="middle">to the Mac</text>
-
-  <!-- adapter body -->
-  <ellipse cx="640" cy="512" rx="330" ry="20" fill="#05070c"/>
-  <rect x="330" y="240" width="620" height="260" rx="26" fill="url(#box)" stroke="#4a5576" stroke-width="3"/>
-  <rect x="330" y="240" width="620" height="16" rx="8" fill="#46527a" opacity="0.6"/>
-  <g stroke="#4a5576" stroke-width="5" stroke-linecap="round">
-    <path d="M400 300 V440"/><path d="M430 300 V440"/><path d="M460 300 V440"/><path d="M490 300 V440"/><path d="M520 300 V440"/>
-  </g>
-  <text x="640" y="362" fill="#eef1f8" font-size="40" font-weight="800" text-anchor="middle">10Gb SFP+</text>
-  <text x="640" y="402" fill="#a4acc3" font-size="22" text-anchor="middle">QNA-T310G1S</text>
-
-  <!-- SFP+ port -->
-  <rect x="772" y="330" width="144" height="90" rx="8" fill="#07090f" stroke="#4a5576" stroke-width="3"/>
-  <rect x="786" y="344" width="116" height="62" rx="4" fill="#141a2a" stroke="#2c3349" stroke-width="2"/>
-  <path d="M800 390 H888" stroke="#4a5576" stroke-width="4" stroke-linecap="round"/>
-  <text x="844" y="452" fill="#a4acc3" font-size="20" font-weight="700" text-anchor="middle">SFP+</text>
-  <path d="M960 375 H1100" stroke="#00d4aa" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 26" fill="none"/>
-  <text x="1040" y="444" fill="#a4acc3" font-size="24" text-anchor="middle">to the switch</text>
-
-  <text x="600" y="620" fill="#eef1f8" font-size="46" font-weight="800" text-anchor="middle">QNAP QNA-T310G1S</text>
-  <text x="600" y="672" fill="#a4acc3" font-size="26" text-anchor="middle">One SFP+ port at 10 Gb/s</text>
-  <text x="600" y="728" fill="#00d4aa" font-size="24" text-anchor="middle">Plugs into a Thunderbolt port</text>
+  <rect width="360" height="240" rx="18" fill="#0d111b"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343f61"/><stop offset="1" stop-color="#1c2439"/></linearGradient><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2b5c"/><stop offset="1" stop-color="#0e3f47"/></linearGradient></defs>
+  <ellipse cx="198" cy="147" rx="100" ry="5" fill="#05070c"/><path d="M44 100 H112" stroke="#4a5576" stroke-width="7" stroke-linecap="round"/><rect x="34" y="88" width="32" height="24" rx="7" fill="#343f61" stroke="#4a5576" stroke-width="1.5"/><rect x="21" y="94" width="14" height="12" rx="3.5" fill="#a4acc3"/><rect x="108" y="56" width="184" height="88" rx="11" fill="url(#g)" stroke="#4a5576" stroke-width="1.5"/><text x="168" y="106" font-size="16" font-weight="800" fill="#eef1f8" text-anchor="middle">10Gb SFP+</text><rect x="228" y="80" width="50" height="38" rx="4" fill="#07090f" stroke="#4a5576" stroke-width="1.5"/><rect x="234" y="86" width="38" height="26" rx="2" fill="#141a2a" stroke="#2c3349" stroke-width="1"/><path d="M240 105 H266" stroke="#4a5576" stroke-width="2" stroke-linecap="round"/><path d="M302 100 H340" stroke="#00d4aa" stroke-width="5" stroke-linecap="round" stroke-dasharray="0.1 10"/>
+  <text x="180" y="197" font-size="16.5" font-weight="700" fill="#eef1f8" text-anchor="middle">QNAP QNA-T310G1S</text>
+  <text x="180" y="218" font-size="12.5" fill="#a4acc3" text-anchor="middle">Thunderbolt in, one 10 Gb/s SFP+ port out</text>
 </svg>

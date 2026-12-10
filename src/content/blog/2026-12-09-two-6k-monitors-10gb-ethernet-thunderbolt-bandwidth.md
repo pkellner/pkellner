@@ -42,7 +42,12 @@ The MacBook has three Thunderbolt ports. Two monitors and a network adapter can 
 
 One cable from the Mac to the first monitor. A second cable from that monitor to the second monitor. Then, because the second monitor still has a free Thunderbolt port, the network adapter goes there, at the end of the chain.
 
-![Configuration 1: MacBook Pro to ASUS 6K monitor 1 to ASUS 6K monitor 2 to the 10Gb network adapter, then over 10 Gb/s SFP+ through the QNAP switch to the QNAP NAS, with a TP-Link Ethernet switch and two Mac Studios on a side branch, all through one Thunderbolt port on the Mac. Measured over the network: send 0.92 Gb/s, receive 5.50 Gb/s.](/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-1-ethernet-on-monitor-chain.svg)
+<figure class="pk-fig">
+  <picture>
+    <source media="(max-width: 620px)" srcset="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-1-ethernet-on-monitor-chain-phone.svg" width="360" height="834" />
+    <img src="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-1-ethernet-on-monitor-chain.svg" alt="Configuration 1: MacBook Pro to ASUS 6K monitor 1 to ASUS 6K monitor 2 to the 10Gb network adapter, then over 10 Gb/s SFP+ through the QNAP switch to the QNAP NAS, with a TP-Link Ethernet switch and two Mac Studios on a side branch, all through one Thunderbolt port on the Mac. Measured over the network: send 0.92 Gb/s, receive 5.50 Gb/s." width="784" height="676" loading="lazy" />
+  </picture>
+</figure>
 
 It is a lovely idea. One cable into the laptop gives you two 6K screens, the wired network and power. Both screens lit up and the network came up. Everything worked.
 
@@ -50,7 +55,12 @@ It is a lovely idea. One cable into the laptop gives you two 6K screens, the wir
 
 The monitors stay chained exactly as before. The only change is that the adapter's cable moves from the back of the second monitor to a second port on the Mac.
 
-![Configuration 2: port 1 of the MacBook Pro goes to monitor 1 and on to monitor 2. Port 2 goes directly to the 10Gb network adapter, then over 10 Gb/s SFP+ through the QNAP switch to the QNAP NAS, with a TP-Link Ethernet switch and two Mac Studios on a side branch. Port 3 is free. Measured over the network: send 9.23 Gb/s, receive 9.41 Gb/s.](/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-2-ethernet-on-own-port.svg)
+<figure class="pk-fig">
+  <picture>
+    <source media="(max-width: 620px)" srcset="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-2-ethernet-on-own-port-phone.svg" width="360" height="834" />
+    <img src="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/config-2-ethernet-on-own-port.svg" alt="Configuration 2: port 1 of the MacBook Pro goes to monitor 1 and on to monitor 2. Port 2 goes directly to the 10Gb network adapter, then over 10 Gb/s SFP+ through the QNAP switch to the QNAP NAS, with a TP-Link Ethernet switch and two Mac Studios on a side branch. Port 3 is free. Measured over the network: send 9.23 Gb/s, receive 9.41 Gb/s." width="784" height="676" loading="lazy" />
+  </picture>
+</figure>
 
 Same Mac, same monitors, same adapter, same switches, same NAS. One cable moved.
 
@@ -80,7 +90,12 @@ I ran one set of tests with the adapter on the chain, moved the one cable, and r
 - **Network only.** iperf3 sends data from one computer's memory to another's and counts it. No disks and no file sharing are involved. I ran it between the MacBook and the M5 Mac Studio, three times in each direction.
 - **Files on the NAS.** A script wrote a 4 GB file of random data to the share and read it back, four times, with the Mac's file cache turned off.
 
-![Two bar charts. Network only: with the adapter on the monitor chain the Mac sends at 0.92 Gb/s and receives at 5.50 Gb/s; on its own port it sends at 9.23 and receives at 9.41. Files on the NAS: on the chain, write 105 MB/s and read 558 MB/s; on its own port, write 527 and read 929.](/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-configuration.svg)
+<figure class="pk-fig">
+  <picture>
+    <source media="(max-width: 620px)" srcset="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-configuration-phone.svg" width="360" height="846" />
+    <img src="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-configuration.svg" alt="Two bar charts. Network only: with the adapter on the monitor chain the Mac sends at 0.92 Gb/s and receives at 5.50 Gb/s; on its own port it sends at 9.23 and receives at 9.41. Files on the NAS: on the chain, write 105 MB/s and read 558 MB/s; on its own port, write 527 and read 929." width="800" height="642" loading="lazy" />
+  </picture>
+</figure>
 
 | Test | Adapter on the monitor chain | Adapter on its own port |
 |---|---:|---:|
@@ -221,7 +236,12 @@ Apple does not document these fields, so here is my reading and my reasons for i
 
 Read that way, the cable from my Mac to the first monitor looks like this:
 
-![Two bars, each the full 40 Gb/s link. Toward the monitors, 39.5 Gb/s is allocated to the two displays and 0.5 Gb/s is not. Back toward the Mac, 0.5 Gb/s is allocated and 39.5 Gb/s is not.](/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/monitor-link-bandwidth-set-aside.svg)
+<figure class="pk-fig">
+  <picture>
+    <source media="(max-width: 620px)" srcset="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/monitor-link-bandwidth-set-aside-phone.svg" width="360" height="540" />
+    <img src="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/monitor-link-bandwidth-set-aside.svg" alt="Two bars, each the full 40 Gb/s link. Toward the monitors, 39.5 Gb/s is allocated to the two displays and 0.5 Gb/s is not. Back toward the Mac, 0.5 Gb/s is allocated and 39.5 Gb/s is not." width="800" height="393" loading="lazy" />
+  </picture>
+</figure>
 
 Of the 40 Gb/s heading toward the monitors, about 22 is allocated to the first monitor's picture and about 17 to the second. Half a gigabit per second is left over. In the other direction almost nothing is allocated.
 
@@ -240,7 +260,12 @@ Everything so far says the pictures and the network are competing for one direct
 
 macOS lists a 30 Hz mode for these monitors at the same 6016 × 3384. Half the frames should mean about half the picture data. With the adapter on the chain, I switched each monitor to 30 Hz in turn, then both, and ran iperf3 each time.
 
-![Bar chart with the adapter on the monitor chain. Both monitors at 60 Hz: send 0.92 Gb/s, receive 5.50. One monitor at 30 Hz: send 1.81, receive 9.41. The other monitor at 30 Hz: send 3.95, receive 9.38. Both at 30 Hz: send 4.83, receive 9.41.](/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-refresh-rate.svg)
+<figure class="pk-fig">
+  <picture>
+    <source media="(max-width: 620px)" srcset="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-refresh-rate-phone.svg" width="360" height="744" />
+    <img src="/postimages2024/2026-12-09-two-6k-monitors-10gbe-thunderbolt/speed-by-refresh-rate.svg" alt="Bar chart with the adapter on the monitor chain. Both monitors at 60 Hz: send 0.92 Gb/s, receive 5.50. One monitor at 30 Hz: send 1.81, receive 9.41. The other monitor at 30 Hz: send 3.95, receive 9.38. Both at 30 Hz: send 4.83, receive 9.41." width="800" height="560" loading="lazy" />
+  </picture>
+</figure>
 
 | Monitors | Send (Mb/s) | Receive (Mb/s) |
 |---|---:|---:|
@@ -385,8 +410,6 @@ That gives me a network link running at everything 10Gb can do in both direction
 None of this changes why I bought the monitors. The sharper text, the exact 2× picture and the honest pixels in Photoshop are all still there, and the daisy chain between the two monitors works well.
 
 What I learned is that the number printed next to a computer's port describes the computer. The speed you get is decided by every device along the cable and by how they share it, and two 6K pictures at 60 Hz take almost all of a 40 Gb/s cable. A monitor like that is not a good place to hang a fast network card.
-
-Justin, the short answer to your question is two cables. Thank you for asking it. I would not have found any of this otherwise.
 
 ## My Hardware List
 

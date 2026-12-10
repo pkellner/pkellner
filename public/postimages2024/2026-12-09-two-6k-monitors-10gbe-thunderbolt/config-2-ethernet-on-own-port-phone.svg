@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 834" width="360" height="834" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Configuration 2: the adapter gets its own port</title>
+  <desc id="d">One Thunderbolt cable leaves the MacBook Pro and goes to the first ASUS 6K monitor, and a second cable goes from that monitor to the second ASUS 6K monitor. That cable now carries pictures only. A separate cable goes from a second port on the Mac straight to the QNAP QNA-T310G1S 10Gb adapter. The adapter connects to a QNAP QSW-308-1C SFP+ switch, which connects to the QNAP TS-932X NAS and to a TP-Link TL-SX105 Ethernet switch with two Mac Studios on it. Every network link runs at 10 gigabits per second. Measured over the network: the Mac sends at 9.23 gigabits per second and receives at 9.41.</desc>
+  <rect width="360" height="834" rx="18" fill="#0d111b"/>
+  <text x="16" y="34" font-size="11.5" font-weight="700" fill="#6fdc4b" letter-spacing="1.5">CONFIGURATION 2</text>
+  <text x="16" y="61" font-size="19" font-weight="700" fill="#eef1f8">The adapter gets its own port</text>
+  <text x="16" y="84" font-size="13.5" fill="#a4acc3">Only the adapter&#x27;s cable moved.</text>
+  <text x="16" y="102" font-size="13.5" fill="#a4acc3">The monitors stay chained.</text>
+  <rect x="16" y="438" width="328" height="172" rx="16" fill="#111726" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="30" y="460" font-size="11" font-weight="700" fill="#a4acc3" letter-spacing="1.2">10 Gb/s NETWORK</text>
+  <text x="30" y="476" font-size="12" fill="#a4acc3">the same in both setups</text>
+  <path d="M93 311 L93 332" fill="none" stroke="#a4acc3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M93 341 L86.5 330.5 L99.5 330.5 Z" fill="#a4acc3" stroke="#a4acc3" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M93 185 L93 234" fill="none" stroke="#a4acc3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M93 243 L86.5 232.5 L99.5 232.5 Z" fill="#a4acc3" stroke="#a4acc3" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M98.0 212 H118" stroke="#a4acc3" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <rect x="118" y="200" width="108" height="24" rx="12.0" fill="#1a2236" stroke="#a4acc3" stroke-width="1.5"/>
+  <text x="172" y="216.3" font-size="12" font-weight="700" fill="#eef1f8" text-anchor="middle">pictures only</text>
+  <path d="M264 185 L264 330" fill="none" stroke="#6fdc4b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M264 341 L254.9 328.5 L273.1 328.5 Z" fill="#6fdc4b" stroke="#6fdc4b" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="202" y="264" width="124" height="26" rx="13.0" fill="#12240f" stroke="#6fdc4b" stroke-width="1.5"/>
+  <text x="264" y="281.5" font-size="12.5" font-weight="700" fill="#eef1f8" text-anchor="middle">its own cable</text>
+  <rect x="16" y="124" width="328" height="58" rx="14" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <g transform="translate(300 139) scale(1.000)" fill="none" stroke="#a4acc3" stroke-width="1.90" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="18" height="13" rx="2"/><path d="M2 22.5h24"/></g>
+  <text x="30" y="150" font-size="15" font-weight="700" fill="#eef1f8">MacBook Pro</text>
+  <text x="30" y="169" font-size="12.5" fill="#a4acc3">M4 Max</text>
+  <rect x="16" y="246" width="154" height="62" rx="14" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <g transform="translate(138 256) scale(0.714)" fill="none" stroke="#a4acc3" stroke-width="2.66" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="22" height="15" rx="2"/><path d="M14 19v4.5M9 24h10"/></g>
+  <text x="28" y="273" font-size="14" font-weight="700" fill="#eef1f8">6K monitor 1</text>
+  <text x="28" y="294" font-size="12" fill="#a4acc3">ASUS · Thunderbolt 4</text>
+  <rect x="16" y="344" width="154" height="62" rx="14" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <g transform="translate(138 354) scale(0.714)" fill="none" stroke="#a4acc3" stroke-width="2.66" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="22" height="15" rx="2"/><path d="M14 19v4.5M9 24h10"/></g>
+  <text x="28" y="371" font-size="14" font-weight="700" fill="#eef1f8">6K monitor 2</text>
+  <text x="28" y="392" font-size="12" fill="#a4acc3">ASUS · Thunderbolt 4</text>
+  <rect x="190" y="344" width="154" height="62" rx="14" fill="#12240f" stroke="#6fdc4b" stroke-width="2"/>
+  <g transform="translate(312 354) scale(0.714)" fill="none" stroke="#eef1f8" stroke-width="2.66" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="17" height="12" rx="3"/><path d="M2 14h6"/><rect x="17" y="12" width="4" height="4" rx="0.8"/></g>
+  <text x="202" y="371" font-size="14" font-weight="700" fill="#eef1f8">10Gb adapter</text>
+  <text x="202" y="392" font-size="12" fill="#a4acc3">QNAP QNA-T310G1S</text>
+  <path d="M264 409 L264 478" fill="none" stroke="#a4acc3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M264 487 L257.6 476.5 L270.4 476.5 Z" fill="#a4acc3" stroke="#a4acc3" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="26" y="490" width="146" height="50" rx="11" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="38" y="511" font-size="14" font-weight="700" fill="#eef1f8">NAS</text>
+  <text x="38" y="529" font-size="12" fill="#a4acc3">QNAP TS-932X</text>
+  <rect x="188" y="490" width="146" height="50" rx="11" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="200" y="511" font-size="14" font-weight="700" fill="#eef1f8">SFP+ switch</text>
+  <text x="200" y="529" font-size="12" fill="#a4acc3">QNAP QSW-308-1C</text>
+  <rect x="26" y="548" width="146" height="50" rx="11" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="38" y="569" font-size="14" font-weight="700" fill="#eef1f8">2 Mac Studios</text>
+  <text x="38" y="587" font-size="12" fill="#a4acc3">M1 Max and M5 Max</text>
+  <rect x="188" y="548" width="146" height="50" rx="11" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="200" y="569" font-size="14" font-weight="700" fill="#eef1f8">Ethernet switch</text>
+  <text x="200" y="587" font-size="12" fill="#a4acc3">TP-Link TL-SX105</text>
+  <path d="M172 515 H188 M172 573 H188 M264 540 V548" stroke="#a4acc3" stroke-width="3" stroke-linecap="round"/>
+  <rect x="16" y="626" width="328" height="160" rx="14" fill="#1a2236" stroke="#2c3349" stroke-width="1.5"/>
+  <text x="32" y="650" font-size="11.5" font-weight="700" fill="#a4acc3" letter-spacing="1.3">THE MAC SENDS AT</text>
+  <text x="32" y="680" font-size="26" fill="#eef1f8"><tspan font-size="26" font-weight="800" fill="#eef1f8">9.23</tspan><tspan font-size="15" font-weight="600" fill="#a4acc3"> Gb/s</tspan></text>
+  <text x="328" y="680" font-size="12.5" fill="#a4acc3" text-anchor="end">of 10 Gb/s</text>
+  <rect x="32" y="690" width="296" height="8" rx="4" fill="#2a3450"/>
+  <rect x="32" y="690" width="273.2" height="8" rx="4" fill="#338ced"/>
+  <text x="32" y="728" font-size="11.5" font-weight="700" fill="#a4acc3" letter-spacing="1.3">THE MAC RECEIVES AT</text>
+  <text x="32" y="758" font-size="26" fill="#eef1f8"><tspan font-size="26" font-weight="800" fill="#eef1f8">9.41</tspan><tspan font-size="15" font-weight="600" fill="#a4acc3"> Gb/s</tspan></text>
+  <text x="328" y="758" font-size="12.5" fill="#a4acc3" text-anchor="end">of 10 Gb/s</text>
+  <rect x="32" y="768" width="296" height="8" rx="4" fill="#2a3450"/>
+  <rect x="32" y="768" width="278.5" height="8" rx="4" fill="#e76624"/>
+  <text x="16" y="810" font-size="12.5" fill="#a4acc3">Measured with iperf3, MacBook Pro to a Mac Studio.</text>
+</svg>
